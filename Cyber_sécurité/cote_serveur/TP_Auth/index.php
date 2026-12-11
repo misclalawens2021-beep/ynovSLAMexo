@@ -35,9 +35,9 @@
 
 			$diff = $d2-> diff($d1); // Calcule l'écart entre les deux dates (objet DateInterval)
 			echo "<br> Différence :" .$diff->days; // Affiche le nombre total de jours d'écart
-			$nbjours = $diff->days; // Stocke le nombre de jours dans une variable
+			$nbJours = $diff->days; // Stocke le nombre de jours dans une variable
 			
-			if ($nbjours >= 30){ // Si le MDP a 30 jours ou plus : changement obligatoire
+			if ($nbJours >= 30){ // Si le MDP a 30 jours ou plus : changement obligatoire
 				// changement de MDP
 				require_once("vue/vue_change_mdp.php"); // Affiche le formulaire de changement de MDP (utilise $email)
 				$tabMdp = $unControleur->genererMdp(); // Génère 5 propositions de mots de passe conformes CNIL
