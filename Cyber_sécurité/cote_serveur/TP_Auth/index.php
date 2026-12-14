@@ -24,7 +24,7 @@
 			echo "<br> Bienvenue ".$unUser['nom']." ".$unUser['prenom']; // Message de bienvenue avec nom et prénom
 			// récupérer la date de changement MDP
 			$dtMdp = $unUser['dateMdp']; // Date du dernier changement de mot de passe (en base)
-			echo "<br> date Mdp dernière connexion :" . $dtMdp; // Affiche cette date
+			echo "<br> Date de la dernière connexion :" . $dtMdp; // Affiche cette date
 			// récupérer la date d'aujourd'hui
 			$dtAuj = date("Y-m-d"); // Date du jour au format AAAA-MM-JJ
 			echo "<br> Date aujourd'hui :" . $dtAuj; // Affiche la date du jour
