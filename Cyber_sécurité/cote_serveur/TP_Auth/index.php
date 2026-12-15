@@ -7,7 +7,7 @@
 <head> <!-- En-tête de la page -->
 	<title>TP AUTH</title> <!-- Titre affiché dans l'onglet du navigateur -->
 </head> <!-- Fin de l'en-tête -->
-<body> <!-- Corps de la page -->
+<body style="background: skyblue;"> <!-- Corps de la page -->
 <center> <!-- Centre le contenu (balise obsolète, remplaçable par du CSS) -->
 	<img src="images/logo_ynov.png" height="150" width="250"> <!-- Logo de l'école Ynov, 250x150 px -->
 	<h1> Site intranet de l'école Ynov </h1> <!-- Titre principal de la page -->
