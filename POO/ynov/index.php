@@ -58,14 +58,28 @@ require_once("promotion.class.php");
             <td> Montant </td>
         </tr> ";
 
-        foreach($this->lesEtudiants as $unEtudiant){
+        foreach($tab as $unEtudiant){
             $chaine .= $unEtudiant->afficher();    
         }
         $chaine .= "</table>";
+        echo $chaine;
 
         echo "<h2> Liste des étudiants en initial </h2>";
         $tab = $unePromotion->getEtudiant("initial");
-        var_dump($tab);
+        $chaine = "<table border = '1'>
+        <tr>
+            <td> Num carte </td>
+            <td> Nom </td>
+            <td> Prenom </td>
+            <td> Statut </td>
+            <td> Montant </td>
+        </tr> ";
+
+        foreach($tab as $unEtudiant){
+            $chaine .= $unEtudiant->afficher();
+        }
+        $chaine .= "</table>";
+        echo $chaine;
         ?>
     </center>
     

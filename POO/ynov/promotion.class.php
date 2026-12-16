@@ -39,6 +39,9 @@ class Promotion {
         foreach($this->lesEtudiants as $unEtudiant){
             $sum += $unEtudiant->getMontant(); 
         }
+        if (count($this->lesEtudiants) === 0) {
+            return 0;
+        }
         return ($sum / count($this->lesEtudiants));
     }
     public function getEtudiant($unStatut){
